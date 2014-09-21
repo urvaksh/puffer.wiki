@@ -20,6 +20,7 @@ class OrderDetail extends AbstractPacket{
 
     @PacketMessage(position=3, length=5)
     private Long amount;
-}```
+}
+```
 
 >And a fixed message "Item11508201300100"
