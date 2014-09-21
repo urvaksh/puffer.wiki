@@ -7,7 +7,6 @@ Puffer is a framework which aids conversions between fixed length messages and P
 Puffer make sit extremly easy to use it's API. You simply have to extend the class AbstractPacket (more on why inheritance is necessary in the section of composing messages) and annotate the fields of the mapped class with @PacketMessage and @PacketList annotations.
 
 Take the following example:
-
 ```Java
 class OrderDetail extends AbstractPacket{
 
@@ -23,4 +22,7 @@ class OrderDetail extends AbstractPacket{
 }
 ```
 
->And a fixed message "Item11508201300100"
+And a fixed message 
+```Java
+"Item11508201300100"
+```
