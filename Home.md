@@ -26,3 +26,5 @@ And a fixed message
 ```Java
 "Item11508201300100"
 ```
+
+The [@PacketMessage](http://projects.codeaspect.com/javadocs/puffer/apidocs/com/codeaspect/puffer/annotations/PacketMessage.html) annotation allows the developer to decelaritavely define to the framework the postition and length of the field that is being mapped to the fixed length message.There are other non-mandatory properties as well realted to conversion, however they are provided with intellegent deafults.
