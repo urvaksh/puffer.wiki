@@ -1,5 +1,4 @@
 [Home](https://github.com/urvaksh/puffer/wiki)  
 [@Annotations](annotations)  
 [Converters](converters)  
-[Using Maven](Maven)  
-[Java Docs](http://projects.codeaspect.com/javadocs/puffer/apidocs/index.html)
+[Composite Packets](composite-packets)
