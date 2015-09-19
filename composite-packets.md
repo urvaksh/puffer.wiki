@@ -3,12 +3,16 @@
 If most of your packets follow a format, its easier and more Object Oriented to simply compose your objects:
 
 ## Sample Packet
-| Header | 200 chars |
+As an example, lets assume the following sample packet structure for all packets.
+
+| Field | Length |
 |--| -- |
+| Header | 200 chars |
 | Data Header | 20 chars |
 | Packet Data | Packet Dependent |
 | Footer | 8 chars |
 
+A simple abstract class could be used as a parent of all such packets.
 ```Java
 public class AbstractProviderPacket extends AbstractMessage {
 
@@ -44,10 +48,10 @@ public class AbstractProviderPacket extends AbstractMessage {
 
 }
 ```
-Now you can implement any packet that follows this skeleton with ease
+And the packets themselves would remain independent (which means you can start from position 1 - so any change in the header or data header would have no impace on the rest of your packets).
 ```Java
 public class ProviderInformationRequestPacket extends AbstractProviderPacket{
-  
+
   @PacketMessage (position=1, length=32, description="Identifier")
   private Long id;
 
