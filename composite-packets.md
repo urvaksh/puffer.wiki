@@ -5,8 +5,9 @@ If most of your packets follow a format, its easier and more Object Oriented to 
 ## Sample Packet
 As an example, lets assume the following sample packet structure for all packets.
 
+
 | Field | Length |
-|--| -- |
+|-------|--------|
 | Header | 200 chars |
 | Data Header | 20 chars |
 | Packet Data | Packet Dependent |
