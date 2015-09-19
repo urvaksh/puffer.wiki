@@ -1,5 +1,5 @@
 [Home](https://github.com/urvaksh/puffer/wiki)  
 [@Annotations](annotations)  
 [Converters](converters)  
-[Discriminators](discriminators)
+[Discriminators](discriminators)   
 [Composite Packets](composite-packets)
