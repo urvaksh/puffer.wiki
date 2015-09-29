@@ -1,4 +1,4 @@
-[Home](https://github.com/urvaksh/puffer/wiki)  
+[Home](Home)  
 [@Annotations](annotations)  
 [Converters](converters)  
 [Discriminators](discriminators)   
