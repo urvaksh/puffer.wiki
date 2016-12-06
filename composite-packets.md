@@ -14,7 +14,7 @@ As an example, lets assume the following sample packet structure for all packets
 
 A simple abstract class could be used as a parent of all such packets.
 ```Java
-public class AbstractProviderPacket extends AbstractMessage {
+public class AbstractProviderPacket implements Message {
 
   //Each of these extends AbstractMessage and have properties with appropriate annotations
   private ProviderHeader header = new ProviderHeader();

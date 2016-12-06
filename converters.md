@@ -94,7 +94,7 @@ public class AmountConverter implements Converter<Double> {
 ```
 and now in the class:
 ```Java
-class OrderDetail extends AbstractPacket{
+class OrderDetail implements Packet{
     @PacketMessage(position=3, length=5, converter=AmountConverter.class)
     private Double amount;
 

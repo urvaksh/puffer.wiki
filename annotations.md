@@ -12,7 +12,7 @@ The @Packet annotation is simply for documentation and is never required or even
 
 ```Java
 @Packet(description="Order Details")
-class OrderDetail extends AbstractPacket{
+class OrderDetail implements Packet{
 }
 ```
 
@@ -42,7 +42,7 @@ In the above code snippet, if the value in the message is T, the value in the PO
 ### @TemporalFormat
 The @TemporalFormat annotation allows developers to specify how strings should be mapped to Date(_s_)
 ```Java
-class OrderDetail extends AbstractPacket{
+class OrderDetail implements Packet{
 
 @PacketMessage(position=2, length=8)
 @TemporalFormat("ddMMyyyy")

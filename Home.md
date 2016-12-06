@@ -8,7 +8,7 @@ Puffer make sit extremly easy to use it's API. You simply have to extend the cla
 
 Take the following example:
 ```Java
-class OrderDetail extends AbstractPacket{
+class OrderDetail implements Packet{
 
     @PacketMessage(position=1, length=5)
     private String name;
@@ -22,7 +22,7 @@ class OrderDetail extends AbstractPacket{
 }
 ```
 
-And a fixed message 
+And a fixed message
 ```Java
 "Item11508201300100"
 ```
